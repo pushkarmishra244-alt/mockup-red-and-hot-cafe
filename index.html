@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red and Hot Cafe and Restaurant — Concept Mockup</title>
+<meta name="description" content="Concept homepage mockup for Red and Hot Cafe and Restaurant, Boring Road, Patna.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ember:#c73e1d;--flame:#e86a2c;--gold:#e9a13b;--maroon:#3d1410;--wine:#5c1f16;--cream:#fff6ea;--paper:#fdf1df;--ink:#3a211a}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit',sans-serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.topbar{background:var(--maroon);color:#ffd9b8;text-align:center;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;padding:10px 16px}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,246,234,.93);backdrop-filter:blur(8px);border-bottom:1px solid #f0d9bd}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:15px 0;gap:16px}
+.logo{font-family:'Fraunces',serif;font-size:1.55rem;font-weight:900;color:var(--maroon);line-height:1}
+.logo span{color:var(--ember);font-style:italic}
+.logo small{display:block;font-family:'Outfit';font-size:.6rem;letter-spacing:.38em;text-transform:uppercase;color:var(--flame);font-weight:700;margin-top:4px}
+.links{display:flex;gap:28px;font-size:.9rem;letter-spacing:.07em;text-transform:uppercase;font-weight:500}
+.links a:hover{color:var(--ember)}
+.btn{display:inline-block;background:linear-gradient(120deg,var(--ember),var(--flame));color:#fff;padding:13px 30px;border-radius:999px;font-weight:600;letter-spacing:.04em;transition:.25s;border:1px solid transparent;box-shadow:0 10px 24px rgba(199,62,29,.28)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(199,62,29,.35)}
+.btn.ghost{background:transparent;color:var(--maroon);border-color:#e3b98d;box-shadow:none}
+.btn.ghost:hover{background:var(--paper)}
+.btn.wa{background:#1faa55;box-shadow:0 10px 24px rgba(31,170,85,.3)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 520px at 88% -10%,#ffd9a8,transparent),radial-gradient(700px 500px at -12% 110%,#ffc4a3,transparent),var(--cream)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(199,62,29,.14) 1.5px,transparent 1.5px);background-size:26px 26px;mask-image:linear-gradient(180deg,transparent,#000 30%,transparent)}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:80px 0 72px}
+.eyebrow{letter-spacing:.36em;text-transform:uppercase;font-size:.72rem;color:var(--ember);font-weight:700;margin-bottom:18px}
+h1{font-family:'Fraunces',serif;font-size:clamp(2.7rem,5.8vw,4.6rem);line-height:1.04;color:var(--maroon);font-weight:900}
+h1 em{color:var(--ember)}
+.lede{font-size:1.14rem;font-weight:300;margin:22px 0 32px;max-width:34rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-note{margin-top:16px;font-size:.86rem;color:#96604a}
+.plate{position:relative;height:520px}
+.plate .disc{position:absolute;inset:4% 6% 4% 10%;border-radius:50%;background:conic-gradient(from 210deg,#7a2415,#c73e1d,#e86a2c,#e9a13b,#c73e1d,#7a2415);box-shadow:0 40px 80px rgba(92,31,22,.35),inset 0 0 0 18px rgba(255,246,234,.25),inset 0 0 0 40px rgba(61,20,16,.18);display:grid;place-items:center;text-align:center;color:#fff6ea;padding:60px}
+.plate .disc b{font-family:'Fraunces',serif;font-size:2.5rem;line-height:1.1;display:block}
+.plate .disc span{letter-spacing:.3em;text-transform:uppercase;font-size:.7rem;color:#ffe1bd}
+.badge{position:absolute;background:#fff;border-radius:16px;box-shadow:0 18px 40px rgba(61,20,16,.18);padding:14px 20px;z-index:2}
+.badge b{font-family:'Fraunces',serif;font-size:1.35rem;color:var(--maroon);display:block;line-height:1.1}
+.badge span{font-size:.76rem;letter-spacing:.1em;text-transform:uppercase;color:#a06a52}
+.badge.one{left:0;top:56px}.badge.two{right:0;bottom:48px}
+.strip{background:linear-gradient(120deg,var(--maroon),var(--wine));color:#ffe1bd}
+.strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 24px;text-align:center}
+.strip b{font-family:'Fraunces',serif;font-size:1.85rem;display:block;color:#fff}
+.strip span{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;color:#f0bd93}
+section{padding:88px 0}
+.sec-head{max-width:660px;margin-bottom:48px}
+.sec-head.center{margin:0 auto 48px;text-align:center}
+h2{font-family:'Fraunces',serif;font-size:clamp(2rem,4vw,2.9rem);color:var(--maroon);line-height:1.14;font-weight:700}
+h2 em{color:var(--ember)}
+.sec-head p{font-weight:300;margin-top:14px;font-size:1.05rem}
+.sample{display:inline-block;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;background:#fde3c8;color:#a34a1c;padding:4px 12px;border-radius:999px;font-weight:700;vertical-align:middle;margin-left:8px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:#fff;border:1px solid #f3ddc0;border-radius:24px;padding:36px 30px;transition:.3s}
+.card:hover{transform:translateY(-6px);box-shadow:0 24px 48px rgba(61,20,16,.13)}
+.icon{width:58px;height:58px;border-radius:18px;background:linear-gradient(140deg,#fde3c8,#f9c489);display:grid;place-items:center;margin-bottom:20px}
+.card h3{font-family:'Fraunces',serif;font-size:1.45rem;color:var(--maroon);margin-bottom:10px}
+.card p{font-weight:300;font-size:.98rem}
+.card ul{list-style:none;margin-top:18px;border-top:1px dashed #f0d3ae}
+.card li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px dashed #f0d3ae;font-size:.95rem}
+.card li b{color:var(--ember);font-weight:700;white-space:nowrap}
+.party{background:linear-gradient(125deg,var(--maroon),#7a2415 60%,var(--ember));color:#ffe9d2;border-radius:34px;padding:62px;display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center;overflow:hidden;position:relative}
+.party::after{content:"";position:absolute;width:440px;height:440px;border-radius:50%;border:1px solid rgba(233,161,59,.45);right:-150px;top:-170px;box-shadow:0 0 0 42px rgba(233,161,59,.07),0 0 0 96px rgba(233,161,59,.05)}
+.party h2{color:#fff}.party p{font-weight:300;margin:16px 0 28px;max-width:31rem}
+.party ul{list-style:none;display:grid;gap:10px;font-weight:300}
+.party li::before{content:"— ";color:var(--gold);font-weight:700}
+.party .price{font-family:'Fraunces',serif;font-size:2.2rem;color:var(--gold);position:relative;z-index:1}
+.party .price small{font-family:'Outfit';font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:#f0bd93;display:block}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.tile{aspect-ratio:4/5;border-radius:22px;display:flex;align-items:flex-end;padding:20px;color:#fff;font-family:'Fraunces',serif;font-size:1.15rem;position:relative;overflow:hidden}
+.tile small{position:absolute;top:16px;left:18px;font-family:'Outfit';font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;opacity:.85}
+.tile:nth-child(1){background:linear-gradient(160deg,#e86a2c,#8f2a12)}
+.tile:nth-child(2){background:linear-gradient(160deg,#e9a13b,#b95a17)}
+.tile:nth-child(3){background:linear-gradient(160deg,#c73e1d,#5c1f16)}
+.tile:nth-child(4){background:linear-gradient(160deg,#a8431f,#3d1410)}
+.tile::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 16%,rgba(255,255,255,.4),transparent 38%),repeating-linear-gradient(115deg,transparent 0 24px,rgba(255,255,255,.06) 24px 25px)}
+.tile span{position:relative;z-index:1}
+.visit{background:#fff;border-block:1px solid #f3ddc0}
+.visit-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.visit-card{border-radius:24px;padding:36px;background:linear-gradient(160deg,var(--cream),var(--paper));border:1px solid #f3ddc0}
+.visit-card h3{font-family:'Fraunces',serif;font-size:1.55rem;color:var(--maroon);margin-bottom:10px}
+.visit-card p{font-weight:300}
+.visit-card ul{list-style:none;margin-top:14px}
+.visit-card li{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed #ecd2ac;font-size:.96rem}
+.book{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+form{background:#fff;border:1px solid #f3ddc0;border-radius:26px;padding:38px;box-shadow:0 24px 60px rgba(61,20,16,.1)}
+label{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:#a06a52;font-weight:700;display:block;margin:16px 0 6px}
+input,select{width:100%;padding:13px 16px;border:1px solid #eccfa8;border-radius:12px;font-family:inherit;font-size:1rem;background:var(--cream)}
+form .btn{width:100%;text-align:center;margin-top:24px;cursor:pointer;font-size:1rem}
+.form-note{font-size:.82rem;color:#a06a52;margin-top:14px;text-align:center}
+#thanks{display:none;background:#eef6ec;border:1px solid #cfe3cb;color:#3d6b3a;border-radius:12px;padding:14px;margin-top:16px;text-align:center}
+footer{background:var(--maroon);color:#f0cfae;padding:56px 0 34px;text-align:center}
+footer .logo{color:#fff}
+footer p{font-weight:300;font-size:.92rem;margin-top:14px}
+footer a{color:var(--gold);text-decoration:underline}
+@media(max-width:900px){.links{display:none}.hero-grid,.party,.book,.visit-grid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.strip .wrap{grid-template-columns:repeat(2,1fr)}.plate{height:400px}.party{padding:42px 28px}section{padding:60px 0}}
+</style>
+</head>
+<body>
+<div class="topbar">Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</div>
+<nav><div class="wrap nav">
+  <a class="logo" href="#">Red <span>and</span> Hot<small>Cafe &amp; Restaurant</small></a>
+  <div class="links"><a href="#about">About</a><a href="#menu">Menu</a><a href="#party">Parties</a><a href="#visit">Visit</a></div>
+  <a class="btn" href="#booking">Book a table</a>
+</div></nav>
+
+<header class="hero"><div class="wrap hero-grid">
+  <div>
+    <p class="eyebrow">Cafe &amp; Restaurant · Boring Road, Patna</p>
+    <h1>Where Patna comes to <em>celebrate.</em></h1>
+    <p class="lede">Good food, warm lights and room for the whole gang — Red and Hot is Boring Road's spot for birthdays, family dinners and evenings that turn into stories.</p>
+    <div class="hero-cta"><a class="btn" href="#booking">Book on WhatsApp</a><a class="btn ghost" href="#menu">See sample menu</a></div>
+    <p class="hero-note">5th Floor, G.V. Mall, Boring Road, Patna · Sample hours: 11 AM – 11 PM</p>
+  </div>
+  <div class="plate" aria-hidden="true">
+    <div class="disc"><div><span>Est. on Boring Road</span><b>Hot plates,<br>red-letter days.</b></div></div>
+    <div class="badge one"><b>~4.6 ★</b><span>Guest rating</span></div>
+    <div class="badge two"><b>5th Floor</b><span>G.V. Mall, Boring Road</span></div>
+  </div>
+</div></header>
+
+<div class="strip"><div class="wrap">
+  <div><b>~4.6 ★</b><span>Average rating</span></div>
+  <div><b>Boring Road</b><span>G.V. Mall, 5th Floor</span></div>
+  <div><b>Birthdays</b><span>Celebration space</span></div>
+  <div><b>Cafe + Kitchen</b><span>All-day dining</span></div>
+</div></div>
+
+<section id="about"><div class="wrap">
+  <div class="sec-head center">
+    <p class="eyebrow">Why Red and Hot</p>
+    <h2>A table for every <em>occasion</em></h2>
+    <p>From a quiet coffee to a full-blown birthday bash, one address on Boring Road does it all.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="1.7"><path d="M4 17h16M5 17a7 7 0 0 1 14 0M12 10V8M10 6h4"/></svg></div>
+      <h3>The Kitchen</h3><p>Comfort food and cafe favourites, served hot through the day for families and foodies alike.</p>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="1.7"><path d="M4 21h16M5 21v-6a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6M12 13V9M12 6a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg></div>
+      <h3>Celebrations</h3><p>A dedicated celebration and birthday-party space — bring the cake, the crew and the camera.</p>
+    </article>
+    <article class="card">
+      <div class="icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c73e1d" stroke-width="1.7"><path d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg></div>
+      <h3>The Location</h3><p>Right on Boring Road at G.V. Mall — easy to reach, easy to gather, hard to leave hungry.</p>
+    </article>
+  </div>
+</div></section>
+
+<section id="menu" style="padding-top:0"><div class="wrap">
+  <div class="sec-head center">
+    <p class="eyebrow">Sample Menu Highlights</p>
+    <h2>A taste of what's <em>cooking</em></h2>
+    <p>Imagine your real menu here — browsable on any phone, ready to order from. <span class="sample">Sample menu &amp; prices</span></p>
+  </div>
+  <div class="cards">
+    <article class="card"><h3>Starters &amp; Snacks</h3><p>To kick things off, for the table.</p>
+      <ul><li>Paneer tikka (sample) <b>₹249*</b></li><li>Crispy corn (sample) <b>₹199*</b></li><li>Veg hakka noodles (sample) <b>₹219*</b></li><li>Peri-peri fries (sample) <b>₹149*</b></li></ul></article>
+    <article class="card"><h3>Mains</h3><p>The hearty centre of the meal.</p>
+      <ul><li>Butter chicken (sample) <b>₹349*</b></li><li>Dal makhani (sample) <b>₹249*</b></li><li>Hyderabadi biryani (sample) <b>₹299*</b></li><li>Alfredo pasta (sample) <b>₹279*</b></li></ul></article>
+    <article class="card"><h3>Cafe &amp; Shakes</h3><p>Sips, shakes and something sweet.</p>
+      <ul><li>Cold coffee (sample) <b>₹179*</b></li><li>KitKat shake (sample) <b>₹219*</b></li><li>Virgin mojito (sample) <b>₹149*</b></li><li>Brownie with ice cream (sample) <b>₹199*</b></li></ul></article>
+  </div>
+  <p style="text-align:center;margin-top:26px;font-size:.85rem;color:#a06a52">* Sample placeholder items and prices for illustration — final menu to be set by the restaurant.</p>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap"><div class="party" id="party">
+  <div>
+    <p class="eyebrow" style="color:var(--gold)">Birthdays &amp; Parties</p>
+    <h2>Your party, <em style="color:var(--gold)">our floor</em></h2>
+    <p>Birthdays, anniversaries, kitty parties and team dinners — a celebration space on Boring Road with food your guests will talk about on the ride home.</p>
+    <ul><li>Decor and cake arrangements (sample)</li><li>Group menus for every budget (sample)</li><li>Music and photo corners (sample)</li></ul>
+    <p style="margin-top:28px"><a class="btn" href="#booking">Plan my party</a></p>
+  </div>
+  <div class="price"><small>Sample party packages from</small>₹499* <span style="font-size:1rem">per guest</span></div>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Gallery</p><h2>Moments worth <em>framing</em></h2>
+  <p>Placeholder tiles — your real food and celebration photos would live here.</p></div>
+  <div class="gallery">
+    <div class="tile"><small>Placeholder</small><span>Signature plates</span></div>
+    <div class="tile"><small>Placeholder</small><span>Birthday setups</span></div>
+    <div class="tile"><small>Placeholder</small><span>Cafe corners</span></div>
+    <div class="tile"><small>Placeholder</small><span>Evenings at G.V. Mall</span></div>
+  </div>
+</div></section>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="sec-head"><p class="eyebrow">Visit Us</p><h2>Find us on <em>Boring Road</em></h2></div>
+  <div class="visit-grid">
+    <div class="visit-card"><h3>Location</h3><p>Red and Hot Cafe and Restaurant<br>5th Floor, G.V. Mall, Boring Road, Patna</p>
+      <p style="margin-top:14px"><a href="#booking" style="color:var(--ember);font-weight:700">Book a table →</a></p></div>
+    <div class="visit-card"><h3>Hours <span class="sample">Sample</span></h3>
+      <ul><li>Monday – Friday <b>11 AM – 11 PM*</b></li><li>Saturday – Sunday <b>11 AM – 11:30 PM*</b></li><li>Party bookings <b>By reservation*</b></li></ul>
+      <p style="margin-top:12px;font-size:.85rem;color:#a06a52">* Sample placeholder hours for illustration.</p></div>
+  </div>
+</div></section>
+
+<section id="booking"><div class="wrap book">
+  <div>
+    <p class="eyebrow">Reserve in Seconds</p>
+    <h2>Booking, as easy as <em>a message</em></h2>
+    <p style="font-weight:300;margin-top:16px;font-size:1.05rem">On the live site, this form can send straight to your WhatsApp — name, guests, date and occasion. Party enquiries land while the idea is fresh; you confirm when you're ready.</p>
+    <p style="margin-top:22px"><a class="btn wa" href="#booking">Book on WhatsApp</a></p>
+    <p class="hero-note">Concept button — would link to the restaurant's real WhatsApp number.</p>
+  </div>
+  <form id="bookForm">
+    <h3 style="font-family:'Fraunces',serif;font-size:1.5rem;color:var(--maroon)">Book a table / party</h3>
+    <label for="n">Your name</label><input id="n" placeholder="e.g. Priya Sharma" required>
+    <label for="o">Occasion</label><select id="o"><option>Table booking</option><option>Birthday party</option><option>Anniversary / celebration</option><option>Group / corporate dinner</option></select>
+    <label for="g">Guests</label><select id="g"><option>2 – 4</option><option>5 – 10</option><option>11 – 25</option><option>25+</option></select>
+    <label for="d">Preferred date</label><input id="d" type="date">
+    <button class="btn" type="submit">Request booking</button>
+    <div id="thanks">This is a concept form — on the live site your request would reach the restaurant instantly.</div>
+    <p class="form-note">Demo only · No details are sent or stored</p>
+  </form>
+</div></section>
+
+<footer><div class="wrap">
+  <div class="logo">Red <span>and</span> Hot <span style="font-size:1rem">Cafe &amp; Restaurant</span></div>
+  <p>Concept mockup by Pushkar Mishra, Patna — not the official website. Sample content for illustration.</p>
+  <p>Designed by <a href="https://pushkar-portfolio-six.vercel.app">Pushkar Mishra</a> · Want a site like this for your business?</p>
+</div></footer>
+<script>
+document.getElementById('bookForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('thanks').style.display='block';});
+</script>
+</body>
+</html>
